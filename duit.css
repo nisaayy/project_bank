@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+}
+
+.header {
+    background-color: #697565;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+.logo {
+    height: 100px;
+}
+
+.welcome-text {
+    font-size: 25px;
+    margin: center;
+}
+
+.notification-icon {
+    height: 30px;
+    cursor: pointer;
+}
+
+.feature-section {
+    display: flex;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+
+.feature {
+    text-align: center;
+}
+
+.feature-icon {
+    height: 50px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.income-expense-section {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.box {
+    background-color: #e0f7fa;
+    padding: 25px;
+    border-radius: 10px;
+    width: 40%;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.amount-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.amount {
+    font-size: 18px;
+}
+
+.hide-btn {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 7px 7px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.profile-icon {
+    height: 50px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+.profile-section span {
+    font-size: 16px;
+}

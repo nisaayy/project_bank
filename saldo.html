@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Rekening</title>
+</head>
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 300px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header {
+            display: flex;
+            justify-content: flex-start;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            width: 75px;
+            height: 50px;
+        }
+
+        .account-info {
+            margin-bottom: 20px;
+        }
+
+        .account-info h2 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .account-info p {
+            margin: 5px 0;
+            color: #666;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+        }
+
+        .back-button {
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .back-button:hover {
+            background-color: #2980b9;
+}
+
+    </style>
+    <div class="container">
+        <!-- Bagian Logo Bank -->
+        <div class="header">
+            <img src="foto/tafa_logo.png" alt="Logo Bank" class="logo">
+        </div>
+        
+        <!-- Informasi Rekening -->
+        <div class="account-info">
+            <h2><label>Informasi Rekening</label></h2>
+            <p><strong>Nomor Rekening:</strong> 1234-5678-9876-5432</p>
+            <p><strong>Saldo:</strong> Rp 1.000.000</p><br>
+        </div>
+        
+        <!-- Tombol Kembali -->
+        <div class="footer">
+            <button class="back-button" onclick="goBack()">Kembali</button>
+        </div>
+    </div>
+
+    <script>
+        function goBack() {
+            window.history.back();
+        }
+    </script>
+</body>
+</html>
